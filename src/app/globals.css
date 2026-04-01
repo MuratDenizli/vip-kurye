@@ -1,0 +1,39 @@
+@import "tailwindcss";
+
+@theme {
+  --color-primary: #1A1A1A;
+  --color-primary-light: #424242;
+  --color-accent: #FFD60A;
+  --color-accent-hover: #E6C009;
+  --color-accent-light: #FFF3B0;
+  --color-neutral-50: #F5F5F5;
+  --color-neutral-400: #9E9E9E;
+  --color-neutral-700: #424242;
+  --color-neutral-900: #1A1A1A;
+  --color-success: #4CAF50;
+  --color-warning: #FF9800;
+  --color-error: #F44336;
+  --color-info: #2196F3;
+  --color-whatsapp: #25D366;
+  --color-whatsapp-hover: #1DA851;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply bg-white text-neutral-700 antialiased;
+  }
+
+  h1, h2, h3, h4 {
+    @apply text-primary font-bold;
+  }
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+}
